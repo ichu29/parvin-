@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parvin ❤️ Rasrii | 2nd Anniversary</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(
+135deg,
+#1a0b2e,
+#3d0c45,
+#6a0572,
+#8b1e3f,
+#2c0b3f
+);
+background-size:400% 400%;
+animation:romanticBG 15s ease infinite;
+overflow-x:hidden;
+color:white;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+position:relative;
+}
+
+.hero h1{
+font-size:5rem;
+font-family:'Great Vibes',cursive;
+animation:glow 2s infinite alternate;
+}
+
+.hero p{
+font-size:1.4rem;
+margin-top:20px;
+}
+
+@keyframes romanticBG{
+0%{
+background-position:0% 50%;
+}
+50%{
+background-position:100% 50%;
+}
+100%{
+background-position:0% 50%;
+}
+}
+
+section{
+padding:80px 10%;
+}
+
+.title{
+text-align:center;
+font-size:3rem;
+margin-bottom:40px;
+font-family:'Great Vibes',cursive;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:20px;
+transition:.5s;
+box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+}
+
+.love-letter{
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(15px);
+padding:40px;
+border-radius:20px;
+line-height:2;
+font-size:1.1rem;
+}
+
+..video{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.video video{
+width:100%;
+max-width:1200px;
+height:700px;
+object-fit:cover;
+border-radius:25px;
+box-shadow:0 15px 35px rgba(0,0,0,.4);
+}
+}
+
+.counter{
+text-align:center;
+font-size:2rem;
+font-weight:bold;
+}
+
+footer{
+text-align:center;
+padding:40px;
+font-size:1.2rem;
+}
+
+.heart{
+position:fixed;
+top:-10px;
+color:red;
+font-size:20px;
+animation:fall linear infinite;
+pointer-events:none;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh);
+}
+}
+
+.music-btn{
+position:fixed;
+bottom:20px;
+right:20px;
+padding:15px 20px;
+border:none;
+border-radius:50px;
+background:#ff006e;
+color:white;
+cursor:pointer;
+font-weight:bold;
+z-index:999;
+}
+
+.timeline{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:rgba(255,255,255,.15);
+padding:25px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:3rem;
+}
+}
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+position:relative;
+overflow:hidden;
+}
+
+.hero-content{
+max-width:900px;
+animation:fadeUp 2s ease;
+}
+
+.welcome{
+font-size:1.2rem;
+letter-spacing:3px;
+margin-bottom:20px;
+animation:blink 3s infinite;
+}
+
+.main-title{
+font-size:6rem;
+font-family:'Great Vibes',cursive;
+text-shadow:0 0 20px #ff4d9d;
+animation:zoomIn 2s ease;
+}
+
+.anniversary{
+font-size:2rem;
+margin-top:15px;
+color:#ffd6e8;
+}
+
+.hero-text{
+margin-top:25px;
+font-size:1.2rem;
+line-height:2;
+color:#f8f8f8;
+}
+
+.love-btn{
+margin-top:35px;
+display:inline-block;
+padding:15px 40px;
+border-radius:50px;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,0.3);
+font-size:1.1rem;
+animation:pulse 2s infinite;
+}
+
+@keyframes zoomIn{
+from{
+transform:scale(.5);
+opacity:0;
+}
+to{
+transform:scale(1);
+opacity:1;
+}
+}
+
+@keyframes fadeUp{
+from{
+transform:translateY(50px);
+opacity:0;
+}
+to{
+transform:translateY(0);
+opacity:1;
+}
+}
+
+@keyframes pulse{
+0%{
+transform:scale(1);
+}
+50%{
+transform:scale(1.08);
+}
+100%{
+transform:scale(1);
+}
+}
+
+@keyframes blink{
+0%,100%{
+opacity:1;
+}
+50%{
+opacity:.5;
+}
+}
+
+@media(max-width:768px){
+
+.main-title{
+font-size:3.5rem;
+}
+
+.anniversary{
+font-size:1.3rem;
+}
+
+.hero-text{
+font-size:1rem;
+}
+
+}
+</style>
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+<source src="8.mpeg" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()" id="musicBtn">
+🎵 Play Music
+</button>
+
+<div class="hero-content">
+
+<h3 class="welcome">✨ Welcome To Our Love Story ✨</h3>
+
+<h1 class="main-title">
+Parvin ❤️ Rasrii
+</h1>
+
+<h2 class="anniversary">
+Happy 2nd Anniversary My Love ❣️
+</h2>
+
+<p class="hero-text">
+730 days, countless memories, endless laughter, and a love that continues to grow stronger every single day.
+Through every smile, every challenge, every misunderstanding, and every beautiful moment, we chose each other again and again.
+Today we celebrate not just an anniversary, but a journey filled with love, trust, care, and unforgettable memories.
+</p>
+
+<div class="love-btn">
+❤️ Forever & Always ❤️
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="title">Our Love Story</h2>
+
+<div class="timeline">
+
+<div class="card">
+<h3>💖 First Meeting</h3>
+<p>It all started during our secondary school days. The first time I saw Rasrii, we talked normally, just like a senior and a junior. At that time, I never imagined that she would become such an important part of my life.
+
+One day, my friends and I went to her house for an open house celebration. We spent the day playing games, laughing, and enjoying the moment together. Everything felt simple and natural, but during that day, I began to notice something special. It seemed like she had a little crush on me, and somehow, I couldn't stop thinking about her afterward.
+
+When I got home, thoughts of her filled my mind. The next day, I gathered my courage and sent her a message telling her that I liked her. We started talking more and getting to know each other better. Instead of rushing into anything, we decided to take our time and see if we were truly meant for each other.
+
+She said "okay," and from that moment, our beautiful story began. What started as a simple friendship in school slowly grew into a journey filled with love, happiness, and unforgettable memories. Today, as we celebrate our anniversary, I am grateful for that one message that changed my life forever.</p>
+</div>
+
+
+<div class="card">
+<h3>💍 Today</h3>
+<p>After she said "okay," our journey began and life slowly moved forward together. We spent more time talking, getting to know each other, and creating beautiful memories. We went on dates, shared countless conversations, and built a strong connection. After eight months, we officially became a couple because she wanted to take her time, and I respected her decision.
+
+Like every relationship, our journey was not always perfect. We faced many challenges, misunderstandings, arguments, and difficult moments. But at the same time, our relationship was filled with love, care, support, happiness, laughter, and countless cute memories that made every moment special.
+
+No matter how many times we disagreed or fought, one thing never changed—she never gave up on us, and neither did I. We always chose our love over our ego, and because of that, we stayed together through every obstacle that came our way.
+
+Today, I am proud of how far we have come. We have grown stronger together, and our bond is stronger than ever. Through every happy moment and every difficult situation, Rasrii has always been there for me.
+
+On this special day, I simply want to say thank you. Thank you for your love, your patience, your support, and for standing by my side through everything. Thank you for choosing us, every single day..</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="title">Photo Gallery</h2>
+
+<div class="gallery">
+<img src="1.jpeg">
+<img src="2.jpeg">
+<img src="3.jpeg">
+<img src="4.jpeg">
+<img src="5.jpeg">
+<img src="6.jpeg">
+</div>
+</section>
+
+<section>
+<h2 class="title">Special Message</h2>
+
+<div class="love-letter">
+Happy 2nd year anniversaryyyy diii thangoooo pilleee🫶🏻💎😚💕 apdi ipdinu 2 years vanthachiii😂🫶🏻 maaa nambe kulle evlothaa sande and problems vanthalum give up panne kudathu daaa🥹😚 appotha inthe mathiri until last varaikum strong ahh caring ah supportive ah irupomm🤗🤍 And thank youu for everything my babyyy naa evlo thappu pannalum enkudheve irruke🫠❣️ Enakku theriyum naatha cumma² ethavthu vele panni unne kaduppu ethuvenu😮‍💨 irrunthalum enkudheve irruke rombe nandriii shelloooww kuttyyy🙏🏻😭 babyyy 👀... Naa unne rombe hurt panniruken vaai vaartheyaale hurt panniruken rombe² please ennaiye manichiruu?? 😘🫶🏻🫂 Aproh maaa enakku eppome neetha and unneiye rombeee² pudikumm friends and fam vide unnetha rombe pudikomm💎👀😚🤍 I loveeee youuu sooo muchhh maaaaaa ennaiye vittu mattum poirathingeee pleaseeee💋🥹 aproh naa babyy mathiri aluven👶🏻 I miss youu maaaa nee kete gift lam vaangi tharen konjo naal wait pannuuu okayy?? 👀 Muahhhhhhhhhhhhhhhhhhhh😚💋 and lassttt uh happyyy 2nd year anniversaryyyyyyy daaa thangoooo!!!!!! 🫠💎😘🤍🍑😚💋🎊🎉
+</div>
+</section>
+
+<section class="video">
+<h2 class="title">Our Memories</h2>
+
+<video controls>
+<source src="7.mp4" type="video/mp4">
+</video>
+</section>
+
+<section>
+    <h2 class="title">Together Since</h2>
+    <div class="counter" id="daysCounter"></div>
+</section>
+
+<footer>
+Made with ❤️ by Parvin for Rasrii ❤️
+</footer>
+
+<script>
+
+// Anniversary Date
+const startDate = new Date("2024-06-25");
+
+function updateCounter(){
+const today = new Date();
+const diff = today - startDate;
+
+const days = Math.floor(diff/(1000*60*60*24));
+
+document.getElementById("daysCounter").innerHTML =
+
+days + " Days Together ❤️";
+}
+
+updateCounter();
+
+// Falling Hearts
+function createHeart(){
+const heart = document.createElement("div");
+
+heart.classList.add("heart");
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=Math.random()*3+4+"s";
+heart.style.fontSize=Math.random()*20+15+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},7000);
+}
+
+setInterval(createHeart,300);
+
+// Music
+const music=document.getElementById("bgMusic");
+
+function toggleMusic(){
+if(music.paused){
+music.play();
+}else{
+music.pause();
+}
+}
+
+// Fade Animation
+const observer = new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.animate([
+{opacity:0,transform:'translateY(50px)'},
+{opacity:1,transform:'translateY(0)'}
+],{
+duration:1000,
+fill:'forwards'
+});
+}
+});
+});
+
+document.querySelectorAll('section').forEach(sec=>{
+observer.observe(sec);
+});
+
+</script>
+
+</body>
+</html>
